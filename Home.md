@@ -1,7 +1,8 @@
 Olá, pessoal! :)
 
-O programinó é um jogo baseado no dominó tradicional, adaptado para abordar o conteúdo de tipos de dados na programação.
-Para testar e começar a jogar, seguem algumas instruções que estou usando baseada na lib de dominó que achei. Este trabalho trata-se de um trabalho de conclusão de curso para obtenção do diploma em Bach. Sistemas de Informação na UFRPE.
+Este trabalho trata-se de um trabalho de conclusão de curso para obtenção do diploma em Bach. Sistemas de Informação na UFRPE. Carinhosamente, o chamei de **Programinó**. O programinó é um jogo baseado no dominó tradicional, adaptado para abordar o conteúdo de tipos de dados na programação.
+
+Para testar e começar a jogar, seguem algumas instruções que estou usando baseada na lib de dominó que achei. 
 
 Você deve ir até o local do código, por exemplo: `C:\Users\gpn\Desktop\TCC\myenv\Scripts\activate`
 
