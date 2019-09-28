@@ -15,7 +15,8 @@ Você deve ir até o local do código, por exemplo: `C:\Users\gpn\Desktop\TCC\my
 `d = programino.Domino(Head(float),Head(float))` -> Faz com o que o jogo comece com a peça do float, float (como fazemos com o "dozão" no dominó tradicional)
 
 `s = programino.Series(target_score=5)` -> Define o score geral como 5. O time que chegar primeiro nesse score, ganha
-s -> mostra o score configurado e ambos scores dos dois times
+
+`s` -> mostra o score configurado e ambos scores dos dois times
 
 `s.scores` -> Mostra os scores dos dois times
 
