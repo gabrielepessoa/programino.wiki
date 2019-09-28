@@ -1,6 +1,6 @@
 Olá, pessoal! :)
 
-Este trabalho trata-se de um trabalho de conclusão de curso para obtenção do diploma em Bach. Sistemas de Informação na UFRPE. Carinhosamente, o chamei de **Programinó**. O programinó é um jogo baseado no dominó tradicional, adaptado para abordar o conteúdo de tipos de dados na programação.
+Este projeto trata-se de um trabalho de conclusão de curso para obtenção do diploma em Bach. Sistemas de Informação na UFRPE. Carinhosamente, o chamei de **Programinó**. O programinó é um jogo baseado no dominó tradicional, adaptado para abordar o conteúdo de tipos de dados na programação.
 
 Para testar e começar a jogar, seguem algumas instruções que estou usando baseada na lib de dominó que achei. (Por enquanto que não desenvolvo a interface gráfica). 
 
