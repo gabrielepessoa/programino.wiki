@@ -12,6 +12,8 @@ Você deve ir até o local do código, por exemplo: `C:\Users\gpn\Desktop\TCC\my
 
 `from programino import Head`
 
+`from programino.ia_programino import IAProgramino`
+
 `d = programino.Domino(Head(float),Head(float))` -> Faz com o que o jogo comece com a peça do float, float (como fazemos com o "dozão" no dominó tradicional)
 
 `s = programino.Series(target_score=5)` -> Define o score geral como 5. O time que chegar primeiro nesse score, ganha
@@ -33,6 +35,13 @@ Você deve ir até o local do código, por exemplo: `C:\Users\gpn\Desktop\TCC\my
 `g.valid_moves` -> Mostra quais são as possíveis jogadas. Mostra as peças e se elas devem ser colocadas a esquerda(true) ou direita(false)
 
 `g.make_move(*g.valid_moves[0])` -> Escolhe qual a peça deve ser usada de acordo com o resultado obtido no comando de valid_moves (a lista começa do zero)
+
+
+Comandos para acionar a inteligência artificial desenvolvida através do algoritmo de minimax
+`from programino.ia_programino import IAProgramino`
+`move = IAProgramino().chose_better_move(g)` -> seleciona peça para melhor jogada
+`g.make_move(*move)` -> joga a peça que contém a melhor jogada
+`g.make_random_move()` -> joga qlqr peça entre as jogadas válidas que estão nas mãos do jogador atual
 
 `g.turn` -> Retorna número do jogador da vez
 
