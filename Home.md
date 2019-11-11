@@ -12,8 +12,6 @@ Você deve ir até o local do código, por exemplo: `C:\Users\gpn\Desktop\TCC\my
 
 `from programino import Head`
 
-`from programino.ia_programino import IAProgramino`
-
 `d = programino.Domino(Head(float),Head(float))` -> Faz com o que o jogo comece com a peça do float, float (como fazemos com o "dozão" no dominó tradicional)
 
 `g = programino.Game.new(starting_domino=d)` -> Começa um novo jogo com a peça inicial passada acima
@@ -27,7 +25,9 @@ Você deve ir até o local do código, por exemplo: `C:\Users\gpn\Desktop\TCC\my
 `g.make_move(*g.valid_moves[0])` -> Escolhe qual a peça deve ser usada de acordo com o resultado obtido no comando de valid_moves (a lista começa do zero)
 
 
-**Comandos para acionar a inteligência artificial desenvolvida através do algoritmo de minimax**
+
+**Comandos para acionar a inteligência artificial(IA) desenvolvida através do algoritmo de minimax**
+**Obs: A IA só deve ser utilizada partindo do princípio de que o jogador 0 é o humano e 1 é a máquina. Caso contrário, o algoritmo não funciona corretamente.**
 
 `from programino.ia_programino import IAProgramino`
 
