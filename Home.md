@@ -38,9 +38,13 @@ Você deve ir até o local do código, por exemplo: `C:\Users\gpn\Desktop\TCC\my
 
 
 Comandos para acionar a inteligência artificial desenvolvida através do algoritmo de minimax
+
 `from programino.ia_programino import IAProgramino`
+
 `move = IAProgramino().chose_better_move(g)` -> seleciona peça para melhor jogada
+
 `g.make_move(*move)` -> joga a peça que contém a melhor jogada
+
 `g.make_random_move()` -> joga qlqr peça entre as jogadas válidas que estão nas mãos do jogador atual
 
 `g.turn` -> Retorna número do jogador da vez
